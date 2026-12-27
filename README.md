@@ -79,4 +79,8 @@ Rolling deviation        28.7856     49.8701                        0.3958
 
 ![Dashboard at desktop width](assets/screenshots/dashboard-desktop.png)
 
+
+![Analytical workflow](assets/screenshots/02_analytical_workflow.png)
+
+*Analytical workflow: representative analytical results from the application.*
 [Mobile dashboard](assets/screenshots/dashboard-mobile.png) · [Guided comparison](assets/screenshots/guided-comparison.png)
